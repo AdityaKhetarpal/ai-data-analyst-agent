@@ -1,0 +1,18 @@
+# AI Data Analyst Agent
+
+> Ask business questions in plain English. A read-only AI agent writes the SQL, checks it, fixes its own errors and answers with a table and chart.
+
+Built by Aditya Khetarpal (portfolio: https://adityakhetarpal.vercel.app). Source code: https://github.com/AdityaKhetarpal/ai-data-analyst-agent
+
+## Pages
+
+- [Ask](https://ai-data-analyst-agent-ten.vercel.app/): Ask a business question; see the SQL, the answer, a table and a chart
+- [SQL playground](https://ai-data-analyst-agent-ten.vercel.app/playground): Run your own SQL on the sample shop database in the browser
+- [Test results](https://ai-data-analyst-agent-ten.vercel.app/results): Execution accuracy on 40 business questions, by difficulty, with every miss explained
+- [How it works](https://ai-data-analyst-agent-ten.vercel.app/how-it-works): The 8 steps: read-only database, schema grounding, prompt, SQL checks, self-correction and testing
+
+## About the author
+
+- [Aditya Khetarpal, portfolio](https://adityakhetarpal.vercel.app): data, business and AI analyst projects
+- [GitHub](https://github.com/AdityaKhetarpal)
+- [LinkedIn](https://www.linkedin.com/in/adityakhetarpal)

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Playground from "@/components/Playground";
 import tables from "@/public/data/tables.json";
 
-export const metadata: Metadata = { title: "SQL playground · AI Data Analyst Agent" };
+export const metadata: Metadata = { alternates: { canonical: "/playground" }, title: "SQL playground · AI Data Analyst Agent" };
 
 export default function PlaygroundPage() {
   return (

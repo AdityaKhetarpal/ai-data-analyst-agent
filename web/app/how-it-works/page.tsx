@@ -8,7 +8,7 @@ import tables from "@/public/data/tables.json";
 import report from "@/public/data/eval.json";
 import type { PromptFile, Report } from "@/lib/types";
 
-export const metadata: Metadata = { title: "How it works · AI Data Analyst Agent" };
+export const metadata: Metadata = { alternates: { canonical: "/how-it-works" }, title: "How it works · AI Data Analyst Agent" };
 const CODE = "https://github.com/AdityaKhetarpal/ai-data-analyst-agent/blob/main/agent/";
 
 function Step({ n, title, file, children }: { n: number; title: string; file: string; children: React.ReactNode }) {

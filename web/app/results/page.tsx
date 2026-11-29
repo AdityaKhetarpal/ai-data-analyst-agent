@@ -5,7 +5,7 @@ import { Highlight } from "@/components/SqlPane";
 import report from "@/public/data/eval.json";
 import type { Report } from "@/lib/types";
 
-export const metadata: Metadata = { title: "Test results · AI Data Analyst Agent" };
+export const metadata: Metadata = { alternates: { canonical: "/results" }, title: "Test results · AI Data Analyst Agent" };
 
 export default function ResultsPage() {
   const r = report as unknown as Report;

@@ -5,6 +5,9 @@ import PipelineStrip from "@/components/PipelineStrip";
 import report from "@/public/data/eval.json";
 import type { Report } from "@/lib/types";
 
+// The home page is the canonical address for "/" (each page sets its own)
+export const metadata = { alternates: { canonical: "/" } };
+
 export default function Home() {
   const r = report as unknown as Report;
   return (
